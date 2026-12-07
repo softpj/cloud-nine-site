@@ -3,67 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cloud Nine support</title>
-<meta name="description" content="Support for Cloud Nine: ADHD Planner — the planner for when plans fall apart.">
-<style>
-  :root { color-scheme: light dark; --ink: #1f2430; --muted: #5b6372; --bg: #fbfaf7; --card: #ffffff; --line: #e4e1d9; --accent: #2f6fdd; }
-  @media (prefers-color-scheme: dark) { :root { --ink: #ecebe6; --muted: #a9adb6; --bg: #14161b; --card: #1c1f26; --line: #2c3039; --accent: #7fa8ff; } }
-  html { background: var(--bg); }
-  body { margin: 0; padding: 0 16px 48px; font: 17px/1.55 -apple-system, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif; color: var(--ink); max-width: 720px; margin-inline: auto; }
-  header { padding: 40px 0 12px; }
-  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 8px; }
-  h2 { font-size: 1.2rem; margin: 32px 0 8px; }
-  .muted { color: var(--muted); }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin: 16px 0; }
-  a { color: var(--accent); }
-  nav a { margin-right: 14px; }
-  dt { font-weight: 600; margin-top: 14px; }
-  dd { margin: 4px 0 0; }
-  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 0.95rem; }
-</style>
+<meta name="description" content="A little help finding your way back. Support for Cloud Nine: ADHD Planner, from smaller plans to reminders, iCloud sync and privacy.">
+<meta name="theme-color" content="#f8f6ef">
+<meta property="og:title" content="Cloud Nine — a way back into your day">
+<meta property="og:description" content="Support for smaller plans, gentle starts and picking up where you left off.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://softpj.github.io/cloud-nine-site/">
+<title>Cloud Nine — support for your next small step</title>
+<link rel="canonical" href="https://softpj.github.io/cloud-nine-site/">
+<link rel="icon" type="image/png" href="app-icon.png">
+<link rel="apple-touch-icon" href="app-icon.png">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header>
-  <nav><a href="index.html" aria-current="page">Support</a><a href="privacy.html">Privacy policy</a></nav>
-  <h1>Cloud Nine: ADHD Planner</h1>
-  <p class="muted">The planner for when plans fall apart. Reset your day to fit the time and energy you have, start with two minutes, and learn how long things really take you.</p>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header wrap">
+<a class="brand" href="index.html" aria-label="Cloud Nine support home"><img src="app-icon.png" width="42" height="42" alt="">Cloud Nine</a>
+<nav aria-label="Main navigation"><a href="#help" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
 </header>
-
-<section class="card">
-  <strong>Get in touch</strong>
-  <p>Email <a href="mailto:softpj@icloud.com">softpj@icloud.com</a>. Replies usually within two days. Please include your iPhone model and iOS version if something isn’t working.</p>
+<main id="main" class="wrap">
+<section class="hero" aria-labelledby="hero-title">
+<div class="hero-copy"><span class="eyebrow">Cloud Nine: ADHD Planner</span><h1 id="hero-title">Plans change.<br><em>You can begin again.</em></h1><p>Make room for the time and energy you have. Find one small next step, and a way back when your day takes a different turn.</p><div class="actions"><a class="button" href="#help">Find an answer</a><a class="button secondary" href="#contact">Get in touch</a></div></div>
+<aside class="day-example" aria-label="Illustration of a small next step, using example content"><div class="example-header"><strong>A gentler kind of plan</strong><span>Example</span></div><div class="next-step"><span class="eyebrow">One next action</span><h3>Open the document.<br>Write one rough line.</h3><p>The whole project can wait a moment.<br>This is enough to start.</p></div><p class="example-note">Small starts. A saved place. Room to reset.</p></aside>
 </section>
-
-<h2>Common questions</h2>
-<dl>
-  <dt>An alert didn’t arrive.</dt>
-  <dd>Check iPhone Settings → Notifications → Cloud Nine (Allow Notifications on), and that a Focus mode isn’t silencing the app. In Cloud Nine, Settings → Gentle reminders shows which alerts are on; a focus session also offers “Turn on timer alerts” if they’re off.</dd>
-
-  <dt>How do I make a day smaller?</dt>
-  <dd>Open the Reset tab and choose “Make a smaller plan”. Tell it the time and energy you have; it keeps fixed appointments and a short break, and nothing changes until you approve it. You can undo it afterwards.</dd>
-
-  <dt>What does “Try a smaller step” do?</dt>
-  <dd>It starts a two-minute version of the task (or five minutes, if you chose that in Settings → Review setup) and returns you to exactly where you paused.</dd>
-
-  <dt>How far ahead is the heads-up before a fixed time?</dt>
-  <dd>Five minutes by default. Change it to 10 or 15 under Settings → Gentle reminders → Before fixed times → How far ahead.</dd>
-
-  <dt>Does Cloud Nine change my calendar?</dt>
-  <dd>No. Apple and Google calendars are read-only. Cloud Nine only reads events so your plan can leave room for them.</dd>
-
-  <dt>How do I sync between my iPhone and iPad?</dt>
-  <dd>Turn on iCloud Sync under Settings → Your data on both devices. Tasks, routines, lists, saved thoughts and settings sync through your private iCloud account. A running timer stays on the device it started on.</dd>
-
-  <dt>I bought ad removal but still see ads.</dt>
-  <dd>Open Settings → Support Cloud Nine → Remove banner ads → Restore purchases. Subscriptions are managed in your Apple account settings.</dd>
-
-  <dt>How do I delete my data?</dt>
-  <dd>Settings → Your data → Clear app data removes everything on that device. Deleting the app does too. iCloud copies are removed from your iCloud settings. See the <a href="privacy.html">privacy policy</a>.</dd>
-
-  <dt>Is this medical advice?</dt>
-  <dd>No. Cloud Nine supports everyday planning. It isn’t a diagnosis, treatment or crisis service. If you’re in crisis, contact your local emergency number or a crisis line.</dd>
-</dl>
-
-<footer class="muted">Published by A P Bhardwaj · <a href="privacy.html">Privacy policy</a></footer>
+<section class="principles" aria-label="Ways Cloud Nine helps"><div><h3>Make today smaller.</h3><p>Review a plan that fits the time and energy you have. Choose what changes.</p></div><div><h3>Start where you are.</h3><p>Try a small starting block when the whole task feels like too much.</p></div><div><h3>Keep a way back.</h3><p>Pause, leave yourself a note, and return to your saved place.</p></div></section>
+<section class="help" id="help" aria-labelledby="help-title">
+<div class="section-intro"><span class="eyebrow">A little practical help</span><h2 id="help-title">Let’s get you<br>unstuck.</h2><p>Open the question that fits. If you need a hand, there’s a person on the other end of the support email.</p></div>
+<div class="help-topics">
+<h3>Planning and starting</h3>
+<details><summary>How do I make my day smaller?</summary><p>Open Reset and choose “Make a smaller plan”. Choose the time and energy you have, then review the proposed plan. Nothing changes until you approve it. You can undo the change before making unrelated edits.</p></details>
+<details><summary>What does a smaller start do?</summary><p>It gives you a short way into a task without treating that block as the whole job. A smaller starter preserves the original task and your paused place. Finishing a focus block does not silently mark the whole task complete.</p></details>
+<details><summary>Can I plan without the AI helper?</summary><p>Yes. You can add and edit tasks, choose your own times and use the built-in planning tools without AI. Optional on-device suggestions are there when you want them; review them before using them.</p></details>
+<h3>Reminders and your devices</h3>
+<details><summary>A notification didn’t arrive. What should I check?</summary><p>In your device’s Settings, open Notifications → Cloud Nine and check that notifications are allowed. Check whether Focus or notification delivery settings are delaying them. In Cloud Nine, review your reminder choices; a focus session also offers timer alerts when they’re off. Notification delivery depends on iOS settings.</p></details>
+<details><summary>Does Cloud Nine change my calendar?</summary><p>No. Apple Calendar and the direct Google Calendar connection are read-only. Cloud Nine reads selected events to help your plan leave room for them.</p></details>
+<details><summary>How do I sync my iPhone and iPad?</summary><p>Open Cloud Nine’s Settings and enable iCloud Sync on both devices using the same Apple Account. Review the sync choices before applying them. A running timer stays on the device where it started.</p></details>
+<h3>Ads, purchases and your data</h3>
+<details><summary>Is the bar at the bottom an ad?</summary><p>The free version can show a banner ad. Depending on the screen and orientation, navigation may sit at the bottom or along the side. Your app version can affect the layout. Ad removal is available in Settings. The <a href="privacy.html#banner-ads">privacy policy explains ad data and choices</a>.</p></details>
+<details><summary>I removed ads, but I still see them.</summary><p>In Cloud Nine’s Settings, open the ad-removal options and choose Restore purchases. Use the Apple Account that made the purchase. Manage subscriptions in your Apple account settings. If restoring does not help, email support with your app version; please leave payment details out of your message.</p></details>
+<details><summary>How do I delete my data?</summary><p>“Clear app data” in Cloud Nine’s Settings removes app data on that device. Synced copies, shared exports and external backups need to be removed separately. Read <a href="privacy.html#deleting-data">Deleting data</a> before clearing anything you want to keep.</p></details>
+<details><summary>Is Cloud Nine medical advice?</summary><p>No. Cloud Nine supports everyday planning. It is not a diagnosis, treatment or crisis service.</p></details>
+</div></section>
+<section class="contact" id="contact" aria-labelledby="contact-title"><div><h2 id="contact-title">Still need a hand?</h2><p>Email support with what happened, your app version, device model and iOS version. Please leave private tasks, passwords and payment details out. Replies usually arrive within two days.</p></div><a class="button" href="mailto:softpj@icloud.com?subject=Cloud%20Nine%20support">Email support</a></section>
+</main>
+<footer class="site-footer wrap"><span>Cloud Nine · Published by A P Bhardwaj</span><nav aria-label="Footer"><a href="privacy.html">Privacy policy</a><a href="mailto:softpj@icloud.com">softpj@icloud.com</a></nav></footer>
 </body>
 </html>
